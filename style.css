@@ -1,0 +1,213 @@
+/* style.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: #333;
+}
+
+nav {
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #2575fc;
+  transform: scale(1.1);
+}
+
+header {
+  background: white;
+  padding: 40px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  position: relative;
+}
+
+header img {
+  height: 160px;
+  width: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #2575fc;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+
+header img:hover {
+  transform: scale(1.05);
+}
+
+.profile-info {
+  text-align: left;
+  color: #555;
+  font-size: 16px;
+  max-width: 500px;
+}
+
+.profile-info h1 {
+  margin: 0 0 10px 0;
+  font-size: 28px;
+  color: #2575fc;
+}
+
+section.skills, section.activities {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+section.skills h2, section.activities h2 {
+  margin-bottom: 25px;
+  font-size: 32px;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.skills-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skills-list span {
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  padding: 12px 25px;
+  border-radius: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+  color: white;
+}
+
+.skills-list span:hover {
+  transform: scale(1.15);
+  filter: brightness(1.2);
+}
+
+.activities-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.activity {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  max-width: 300px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.activity img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.activity:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.certificates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.cert {
+  background: white;
+  border: 3px dashed #aaa;
+  border-radius: 15px;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  color: #888;
+  font-size: 18px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+  transition: 0.3s;
+  padding: 20px;
+}
+
+.cert:hover {
+  border-color: #2575fc;
+  color: #2575fc;
+  transform: scale(1.1);
+}
+
+.cert a {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #2575fc;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cert a:hover {
+  background: #6a11cb;
+  transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #fff;
+  font-size: 15px;
+  margin-top: 40px;
+  background: rgba(0,0,0,0.3);
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  color: #2575fc;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #6a11cb;
+  transform: scale(1.2);
+}
